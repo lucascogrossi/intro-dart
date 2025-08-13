@@ -1,3 +1,5 @@
+import 'dart:io';
+
 /*
 1 ) Faça um algoritmo que receba os valores A, B, C e imprima na tela se a soma de
     A + B é menor que C
@@ -72,3 +74,18 @@ void ex7(int N) {
 8) Escreva um algoritmo que receba um valor inicial A e imprima a sequência de
 valores do cálculo de A! e o seu resultado. Ex: 5! = 5 X 4 X 3 X 2 X 1 = 120
 */
+
+void ex8(int A) {
+  int fact = 1, i = 0;
+  while (A > i) {
+    fact = fact * (A - i);
+    i++;
+  }
+
+  // https://stackoverflow.com/questions/14073217/print-without-a-newline-in-dart
+  stdout.write('$A! = ');
+  for (int i = A; i > 0; i--) {
+    i > 1 ? stdout.write('$i X ') : stdout.write('$i');
+  }
+  print(' = $fact');
+}

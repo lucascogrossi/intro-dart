@@ -9,4 +9,5 @@ void main(List<String> arguments) {
   print(basico.ex5());
   basico.ex6();
   basico.ex7(2);
+  basico.ex8(5);
 }
