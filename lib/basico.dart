@@ -32,6 +32,24 @@ int ex3(int A, int B) {
 4) Escreva um algoritmo que receba três valores inteiros e diferentes e mostre-os
 em ordem decrescente
 */
+void ex4(int A, int B, int C) {
+  var list = [A, B, C];
+  print('Original: $list');
+
+  // Bubble sort
+  for (int j = 0; j < list.length - 1; j++) {
+    for (int i = 1; i < list.length; i++) {
+      if (list[i - 1] < list[i]) {
+        // Swap
+        int tmp = list[i - 1];
+        list[i - 1] = list[i];
+        list[i] = tmp;
+      }
+    }
+  }
+
+  print('Decrescente: $list');
+}
 
 /*
 5) Desenvolver um algoritmo que efetue a soma de todos os números ímpares
